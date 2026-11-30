@@ -4,6 +4,20 @@
 
 This repository contains a complete Ada SPARK implementation of the **optimized elementary version of Sims's algorithm** from Donald E. Knuth's 1991 paper "Efficient Representation of Perm Groups". This implementation replaces the original TAOCP algorithms with the more efficient Filter/Sift and Enter algorithms.
 
+## Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [File Structure](#file-structure)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Implementation Details](#implementation-details)
+- [References](#references)
+- [License](#license)
+- [Contributing](#contributing)
+- [Support](#support)
+
 ## Overview
 
 This implementation provides:
@@ -202,15 +216,6 @@ The key invariant:
 For all k, j: if σₖⱼ is present, then σₖⱼ ∈ Γ(k) and σₖⱼ(k) = j
 ```
 
-## Version History
-
-| Version | Date       | Description |
-|---------|------------|-------------|
-| 0.01-0.08 | 2024    | Initial TAOCP implementation with various fixes |
-| 0.09    | 2024      | Comprehensive SPARK fixes and documentation |
-| 0.10    | 2024      | Final version with comprehensive comments |
-| 0.11    | 2024      | **Refactored to Sims's Algorithm (1991)** - Replaced TAOCP algorithms with Sift/Enter, Optional_Permutation data structure |
-
 ## References
 
 1. Knuth, Donald E. *The Art of Computer Programming*, Volume 2: Seminumerical Algorithms. Addison-Wesley, 1969. Section 4.6.3: Semi-invariants of a Group.
@@ -242,3 +247,5 @@ For questions or issues, please refer to:
 - The GitHub repository issues page
 - Knuth's "Efficient Representation of Perm Groups" (1991)
 - SPARK documentation for formal verification guidance
+
+The version history is in [CHANGELOG.md](CHANGELOG.md).
